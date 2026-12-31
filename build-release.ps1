@@ -1,4 +1,4 @@
-param([string]$Version='2.1.0', [string]$ISCC, [switch]$SkipPlayer)
+﻿param([string]$Version='3.0.0', [string]$ISCC, [switch]$SkipPlayer)
 $ErrorActionPreference='Stop'
 Set-Location -LiteralPath $PSScriptRoot
 if (-not $SkipPlayer) { & .\build.ps1 }
